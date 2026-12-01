@@ -51,7 +51,7 @@ A world-class, high-performance personal developer portfolio for **Farrukh Bashi
      5. *Integrated Risk Management (IRM) Solutions*
      6. *Performance Analytics Dashboards*
 6. **Web Projects**:
-   - Personal builds with live demos and source: CoinBounce, Employee Job Portal, VitalCare store, E-Commerce shop, MERN ToDo.
+   - Personal builds with live demos and source: CoinBounce, Employee Job Portal, Revora website, E-Commerce shop, MERN ToDo.
 7. **Certifications & Education**:
    - ServiceNow CIS - Data Foundations (CIS-DF).
    - ServiceNow Performance Analytics Badge.
